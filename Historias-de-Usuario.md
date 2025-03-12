@@ -3,7 +3,7 @@
 | ID    | Nombre |
 |-------|----------------------------------------------|
 | [HU001](https://github.com/migueltovarb/ISWElectiva110202-16/issues/3) | Pantalla de Bienvenida|
-| [HU002](https://github.com/migueltovarb/ISWElectiva110202-16/issues/4) | Inicio de Sesión Seguro con Gestión de Errores y Redirecciones  |
+| [HU002](https://github.com/migueltovarb/ISWElectiva110202-16/issues/4) | Iniciar Sesion |
 | [HU003](https://github.com/migueltovarb/ISWElectiva110202-16/issues/5) | Registro Integral de Nuevos Usuarios |
 | [HU004](https://github.com/migueltovarb/ISWElectiva110202-16/issues/6) | Recuperación de Credenciales |
 | [HU005](https://github.com/migueltovarb/ISWElectiva110202-16/issues/9) | Generación y Mantenimiento de Sesiones Seguras |
