@@ -1,10 +1,4 @@
-# Escenarios de Calidad
-
-## Escenario de Calidad 1
-
-| **ID**     | **Nombre**               | **Versión** |
-|-----------|-------------------------|------------|
-| EC001     | Adecuación Funcional     | 1.0        |
+# Escenario de Calidad 1
 
 | **Fuente**                        | **Estímulo**                                                                                  | **Artefacto**                                      | **Ambiente**              |
 |------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------|---------------------------|
@@ -16,11 +10,7 @@
 
 ---
 
-## Escenario de Calidad 2
-
-| **ID**     | **Nombre**               | **Versión** |
-|-----------|-------------------------|------------|
-| EC002     | Eficiencia de Desempeño    | 1.0        |
+# Escenario de Calidad 2
 
 | **Fuente**                        | **Estímulo**                                                                                  | **Artefacto**                                      | **Ambiente**              |
 |------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------|---------------------------|
@@ -32,11 +22,7 @@
 
 ---
 
-## Escenario de Calidad 3
-
-| **ID**     | **Nombre**               | **Versión** |
-|-----------|-------------------------|------------|
-| EC003     | Compatibilidad     | 1.0        |
+# Escenario de Calidad 3
 
 | **Fuente**                        | **Estímulo**                                                                                  | **Artefacto**                                      | **Ambiente**              |
 |------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------|---------------------------|
@@ -49,11 +35,7 @@
 ---
 
 
-## Escenario de Calidad 4
-
-| **ID**     | **Nombre**               | **Versión** |
-|-----------|-------------------------|------------|
-| EC004     | Usabilidad    | 1.0        |
+# Escenario de Calidad 4
 
 | **Fuente**                        | **Estímulo**                                                                                  | **Artefacto**                                      | **Ambiente**              |
 |------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------|---------------------------|
@@ -65,11 +47,7 @@
 
 ---
 
-## Escenario de Calidad 5
-
-| **ID**     | **Nombre**               | **Versión** |
-|-----------|-------------------------|------------|
-| EC005     | Fiabilidad   | 1.0        |
+# Escenario de Calidad 5
 
 | **Fuente**                        | **Estímulo**                                                                                  | **Artefacto**                                      | **Ambiente**              |
 |------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------|---------------------------|
@@ -81,11 +59,7 @@
 
 ---
 
-## Escenario de Calidad 6
-
-| **ID**     | **Nombre**               | **Versión** |
-|-----------|-------------------------|------------|
-| EC006  |Seguridad   | 1.0        |
+# Escenario de Calidad 6
 
 | **Fuente**                        | **Estímulo**                                                                                  | **Artefacto**                                      | **Ambiente**              |
 |------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------|---------------------------|
@@ -97,11 +71,7 @@
 
 ---
 
-## Escenario de Calidad 7
-
-| **ID**     | **Nombre**               | **Versión** |
-|-----------|-------------------------|------------|
-| EC007    | Mantenibilidad   | 1.0        |
+# Escenario de Calidad 7
 
 | **Fuente**                        | **Estímulo**                                                                                  | **Artefacto**                                      | **Ambiente**              |
 |------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------|---------------------------|
@@ -109,23 +79,7 @@
 
 | **Respuesta**                                                                                       | **Medida de Respuesta**                                                                                     |
 |----------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
-| Se implementa la nueva funcionalidad en un entorno de desarrollo con alta cobertura de pruebas (≥ 80%) y se despliega sin interrumpir el servicio más de 1 hora. | < 1 hora de downtime en producción, con 80% de cobertura en pruebas unitarias e integración de los módulos afectados. |
-
----
-
-## Escenario de Calidad 8
-
-| **ID**     | **Nombre**               | **Versión** |
-|-----------|-------------------------|------------|
-| EC008    |Portabilidad  | 1.0        |
-
-| **Fuente**                        | **Estímulo**                                                                                  | **Artefacto**                                      | **Ambiente**              |
-|------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------|---------------------------|
-|Equipo de Infraestructura / Dirección de TI| Necesidad de migrar la aplicación de un servidor Linux (Ubuntu) a un Windows Server sin cambios en el código fuente. | Código fuente, Contenedores Docker (opcional) |Entornos On-Premise o Cloud   |
-
-| **Respuesta**                                                                                       | **Medida de Respuesta**                                                                                     |
-|----------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
-| El sistema se implementa en la nueva plataforma en menos de 2 horas, sin requerir refactorizaciones extensas. | Migración completada en < 2 horas, con pruebas exitosas de las funcionalidades principales (inscripción, notas, etc.) en el nuevo entorno. |
+| Se implementa la nueva funcionalidad en un entorno de desarrollo con alta cobertura de pruebas (≥ 80%) y se despliega sin interrumpir el servicio más de 1 hora. | < 1 hora de downtime en producción, con 80% de cobertura en pruebas unitarias e integración de los módulos afectados.
 
 ---
 
