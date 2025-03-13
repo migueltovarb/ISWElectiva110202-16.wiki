@@ -9,7 +9,7 @@
 | [HU005](https://github.com/migueltovarb/ISWElectiva110202-16/issues/16) | Consulta de Asignaturas Disponibles |
 | [HU006](https://github.com/migueltovarb/ISWElectiva110202-16/issues/11) | Consulta de Materias Inscritas |
 | [HU007](https://github.com/migueltovarb/ISWElectiva110202-16/issues/17) | Inscripción de Materias para Estudiantes |
-| [HU010](https://github.com/migueltovarb/ISWElectiva110202-16/issues/8) | Confirmación y Resumen de Materias Inscritas |
+| [HU009](https://github.com/migueltovarb/ISWElectiva110202-16/issues/8) | Confirmación y Resumen de Materias Inscritas |
 | [HU011](https://github.com/migueltovarb/ISWElectiva110202-16/issues/19) | Consulta de Calificaciones Detalladas |
 | [HU012](https://github.com/migueltovarb/ISWElectiva110202-16/issues/20) | Navegación Intuitiva y Segura para Estudiantes |
 | [HU013](https://github.com/migueltovarb/ISWElectiva110202-16/issues/21) | Acceso Seguro y Protección de la Información Académica  |
