@@ -48,18 +48,18 @@ En esta sección se detallan los requisitos no funcionales del sistema, organiza
 
 ---
 
-## 🔹 Requisito NF7: Mantenibilidad
+## 🔹 Requisito NF6: Mantenibilidad
 
-| **ID**   | NF7 |
+| **ID**   | NF6 |
 |----------|-----|
 | **Nombre** | Mantenibilidad |
 | **Descripción** | El sistema debe desarrollar su arquitectura de manera modular, con un 80% de cobertura de pruebas unitarias y de integración, de modo que cualquier actualización o corrección de errores pueda realizarse sin interrumpir más de 1 hora los servicios académicos. |
 
 ---
 
-## 🔹 Requisito NF8: Portabilidad
+## 🔹 Requisito NF7: Portabilidad
 
-| **ID**   | NF8 |
+| **ID**   | NF7 |
 |----------|-----|
 | **Nombre** | Portabilidad |
 | **Descripción** | El sistema debe poder desplegarse en entornos Linux (Ubuntu 20.04 o superior) y Windows Server 2019 sin cambios en el código fuente, permitiendo la migración entre dichos entornos en menos de 2 horas, con soporte para contenedores Docker. |
