@@ -14,14 +14,12 @@
 | [HU010](https://github.com/migueltovarb/ISWElectiva110202-16/issues/22) |Listado de Materias Dictadas  |
 | [HU011](https://github.com/migueltovarb/ISWElectiva110202-16/issues/23) | Detalle de Materias Dictadas |
 | [HU012](https://github.com/migueltovarb/ISWElectiva110202-16/issues/24) | Listado Completo de Estudiantes Matriculados |
-| [HU017](https://github.com/migueltovarb/ISWElectiva110202-16/issues/25) | Búsqueda, Filtrado y Selección de Estudiantes |
-| [HU018](https://github.com/migueltovarb/ISWElectiva110202-16/issues/26) | Registro de Nuevas Calificaciones |
-| [HU019](https://github.com/migueltovarb/ISWElectiva110202-16/issues/27) | Edición y Actualización de Calificaciones |
-| [HU020](https://github.com/migueltovarb/ISWElectiva110202-16/issues/7) | Consulta del Desglose de Evaluaciones por Materia |
-| [HU021](https://github.com/migueltovarb/ISWElectiva110202-16/issues/28) | Interfaz de Navegación Fluida para Profesores |
-| [HU022](https://github.com/migueltovarb/ISWElectiva110202-16/issues/29) | Acceso Seguro a Funcionalidades Académicas para Profesores |
-| [HU023](https://github.com/migueltovarb/ISWElectiva110202-16/issues/30) | Visualización del Listado de Usuarios para Administradores |
-| [HU024](https://github.com/migueltovarb/ISWElectiva110202-16/issues/44) | Edición y Actualización de Datos de Usuarios |
+| [HU013](https://github.com/migueltovarb/ISWElectiva110202-16/issues/25) | Búsqueda, Filtrado y Selección de Estudiantes |
+| [HU014](https://github.com/migueltovarb/ISWElectiva110202-16/issues/26) | Registro de Nuevas Calificaciones |
+| [HU015](https://github.com/migueltovarb/ISWElectiva110202-16/issues/27) | Edición y Actualización de Calificaciones |
+| [HU016](https://github.com/migueltovarb/ISWElectiva110202-16/issues/7) | Consulta del Desglose de Evaluaciones por Materia |
+| [HU017](https://github.com/migueltovarb/ISWElectiva110202-16/issues/30) | Visualización del Listado de Usuarios para Administradores |
+| [HU018](https://github.com/migueltovarb/ISWElectiva110202-16/issues/44) | Edición y Actualización de Datos de Usuarios |
 | [HU025](https://github.com/migueltovarb/ISWElectiva110202-16/issues/2) | Desactivación y Eliminación de Usuarios   |
 | [HU026](https://github.com/migueltovarb/ISWElectiva110202-16/issues/32) |Creación Manual de Nuevos Usuarios|
 | [HU027](https://github.com/migueltovarb/ISWElectiva110202-16/issues/33) | Gestión y Visualización de Carreras, Semestres y Materias |
