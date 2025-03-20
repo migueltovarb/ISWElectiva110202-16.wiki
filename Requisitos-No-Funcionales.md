@@ -29,30 +29,22 @@ En esta sección se detallan los requisitos no funcionales del sistema, organiza
 
 ---
 
-## 🔹 Requisito NF4: Usabilidad
+
+## 🔹 Requisito NF4: Fiabilidad
 
 | **ID**   | NF4 |
-|----------|-----|
-| **Nombre** | Usabilidad |
-| **Descripción** | El sistema debe cumplir con las pautas de accesibilidad (WCAG 2.1 nivel AA) y obtener al menos un 85% de satisfacción en pruebas de usabilidad realizadas con una muestra representativa de estudiantes, profesores y administradores. |
-
----
-
-## 🔹 Requisito NF5: Fiabilidad
-
-| **ID**   | NF5 |
 |----------|-----|
 | **Nombre** | Fiabilidad |
 | **Descripción** | La aplicación debe presentar una disponibilidad mínima del 99,5% durante los periodos de operación académica, con un tiempo de recuperación ante fallas críticas no mayor a 4 horas y manteniendo la integridad de los datos ante caídas imprevistas. |
 
 ---
 
-## 🔹 Requisito NF6: Seguridad
+## 🔹 Requisito NF5: Seguridad
 
-| **ID**   | NF6 |
+| **ID**   | NF5 |
 |----------|-----|
 | **Nombre** | Seguridad |
-| **Descripción** | Todas las comunicaciones entre cliente y servidor deben realizarse a través de HTTPS, con cifrado robusto de contraseñas y control de acceso basado en roles (RBAC). Además, se registrarán en auditoría las acciones críticas (creación y modificación de usuarios, asignaciones, calificaciones), con el fin de detectar accesos no autorizados o comportamientos anómalos. |
+| **Descripción** | Todas las comunicaciones entre cliente y servidor deben realizarse a través de HTTPS, con cifrado robusto de contraseñas. Además, se registrarán en auditoría las acciones críticas (creación y modificación de usuarios, asignaciones, calificaciones), con el fin de detectar accesos no autorizados o comportamientos anómalos. |
 
 ---
 
