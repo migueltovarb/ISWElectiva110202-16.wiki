@@ -12,7 +12,7 @@
 | [HU008](https://github.com/migueltovarb/ISWElectiva110202-16/issues/8) | Confirmación y Resumen de Materias Inscritas |
 | [HU009](https://github.com/migueltovarb/ISWElectiva110202-16/issues/19) | Consulta de Calificaciones Detalladas |
 | [HU010](https://github.com/migueltovarb/ISWElectiva110202-16/issues/22) |Listado de Materias Dictadas  |
-| [HU015](https://github.com/migueltovarb/ISWElectiva110202-16/issues/23) | Detalle de Materias Dictadas |
+| [HU011](https://github.com/migueltovarb/ISWElectiva110202-16/issues/23) | Detalle de Materias Dictadas |
 | [HU016](https://github.com/migueltovarb/ISWElectiva110202-16/issues/24) | Listado Completo de Estudiantes Matriculados |
 | [HU017](https://github.com/migueltovarb/ISWElectiva110202-16/issues/25) | Búsqueda, Filtrado y Selección de Estudiantes |
 | [HU018](https://github.com/migueltovarb/ISWElectiva110202-16/issues/26) | Registro de Nuevas Calificaciones |
