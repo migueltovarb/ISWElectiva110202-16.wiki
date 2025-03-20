@@ -35,4 +35,4 @@
 | [HU031](https://github.com/migueltovarb/ISWElectiva110202-16/issues/42) | Gestión del Calendario Académico |
 | [HU032](https://github.com/migueltovarb/ISWElectiva110202-16/issues/43) | Panel Central de Administración |
 | [HU033](https://github.com/migueltovarb/ISWElectiva110202-16/issues/15) | Gestión de Datos Personales del Usuario |
-| [HU036](https://github.com/migueltovarb/ISWElectiva110202-16/issues/12) | Acceso a Sección de Ayuda y Preguntas Frecuentes |
+| [HU034](https://github.com/migueltovarb/ISWElectiva110202-16/issues/12) | Acceso a Sección de Ayuda y Preguntas Frecuentes |
