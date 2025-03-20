@@ -43,7 +43,7 @@
 
 | **Respuesta**                                                                                       | **Medida de Respuesta**                                                                                     |
 |----------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
-| Se implementan lineamientos de diseño responsivo y accesible (WCAG 2.1 AA). Las tareas principales se completan en menos de 3 clics/pasos. | ≥ 85% de satisfacción en encuestas de usabilidad y < 10% de incidencias reportadas en las pruebas de UX. |
+| Se implementan lineamientos de diseño responsive y accesible para móviles y computadores de escritorio. Las tareas principales se completan en menos de 3 clics/pasos. | Ajuste de la aplicación a los dos tipos de pantalla |
 
 ---
 
