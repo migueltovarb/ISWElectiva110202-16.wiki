@@ -16,4 +16,6 @@
 3. https://www.youtube.com/watch?v=YWIMYRq5W48&ab_channel=camilazambrano
 
 ## Spring number 4
-https://www.youtube.com/watch?v=55KC_t1bcvw
+1. https://www.youtube.com/watch?v=55KC_t1bcvw
+2. https://www.youtube.com/watch?v=J0s0a60am0E&feature=youtu.be
+3. https://youtu.be/nxDVbC-cAmo
